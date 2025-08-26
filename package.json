@@ -1,0 +1,24 @@
+{
+  "name": "s10-stats",
+  "version": "1.0.0",
+  "description": "A website to keep track of series predictions &amp; KKSMVP awards given out by the Section 10 Podcast",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/niclake/s10-stats.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/niclake/s10-stats/issues"
+  },
+  "homepage": "https://github.com/niclake/s10-stats#readme",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}
